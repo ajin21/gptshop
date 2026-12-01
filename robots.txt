@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://aixiaogu.com/sitemap.xml
+Sitemap: https://xiaogugpt.top/sitemap.xml
