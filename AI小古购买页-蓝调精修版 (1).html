@@ -98,14 +98,7 @@ html::-webkit-scrollbar-thumb{
 body{
   background:var(--bg);
   color:var(--reading-ink);
-  font-family:
-    Inter,
-    "Noto Sans SC",
-    "PingFang SC",
-    "Microsoft YaHei",
-    system-ui,
-    -apple-system,
-    sans-serif;
+  font-family:system-ui,sans-serif;
   font-size:16px;
   line-height:1.75;
   -webkit-font-smoothing:antialiased;
@@ -150,11 +143,11 @@ svg{
 }
 
 .mono{
-  font-family:ui-monospace,SFMono-Regular,Menlo,monospace;
+  font-family:ui-monospace,monospace;
 }
 
 .eyebrow{
-  font-family:ui-monospace,SFMono-Regular,Menlo,monospace;
+  font-family:ui-monospace,monospace;
   font-size:11px;
   font-weight:850;
   letter-spacing:.17em;
@@ -281,7 +274,7 @@ svg{
 .brand-copy small{
   display:block;
   margin-top:3px;
-  font:800 11px/1 ui-monospace,SFMono-Regular,Menlo,monospace;
+  font:800 11px/1 ui-monospace,monospace;
   letter-spacing:.17em;
   color:#5c6169;
 }
@@ -603,7 +596,7 @@ svg{
 .ap-head span:first-child,
 .ap-head span:last-child{
   color:#5c6169;
-  font:800 11px/1 ui-monospace,SFMono-Regular,Menlo,monospace;
+  font:800 11px/1 ui-monospace,monospace;
   letter-spacing:.12em;
 }
 
@@ -683,7 +676,7 @@ svg{
 }
 
 .ap-no{
-  font:850 11px/1 ui-monospace,SFMono-Regular,Menlo,monospace;
+  font:850 11px/1 ui-monospace,monospace;
   letter-spacing:.12em;
   color:#5c6169;
 }
@@ -879,7 +872,7 @@ svg{
   border:1px solid #c2cddc;
   background:#ecf1f8;
   color:#3b4f69;
-  font:900 11px/1 ui-monospace,SFMono-Regular,Menlo,monospace;
+  font:900 11px/1 ui-monospace,monospace;
   letter-spacing:.035em;
   white-space:nowrap;
 }
@@ -912,7 +905,7 @@ svg{
 
 .plan-price .currency{
   margin-bottom:7px;
-  font:850 15px/1 ui-monospace,SFMono-Regular,Menlo,monospace;
+  font:850 15px/1 ui-monospace,monospace;
   color:#4d596a;
 }
 
@@ -1222,7 +1215,7 @@ svg{
   background:transparent;
   color:#878b92;
   text-align:center;
-  font:850 19px/1 ui-monospace,SFMono-Regular,Menlo,monospace;
+  font:850 19px/1 ui-monospace,monospace;
   letter-spacing:-.055em;
   transition:color .28s var(--ease),opacity .28s var(--ease);
 }
@@ -1336,7 +1329,7 @@ svg{
 }
 
 .s-cap{
-  font:850 11px/1 ui-monospace,SFMono-Regular,Menlo,monospace;
+  font:850 11px/1 ui-monospace,monospace;
   letter-spacing:.18em;
   fill:#92959b;
 }
@@ -1408,7 +1401,7 @@ svg{
 }
 
 .s-en{
-  font:850 11px/1 ui-monospace,SFMono-Regular,Menlo,monospace;
+  font:850 11px/1 ui-monospace,monospace;
   letter-spacing:.13em;
   fill:#6d7177;
   transition:fill .32s var(--ease);
@@ -1464,7 +1457,7 @@ svg{
 }
 
 .s-result-step{
-  font:850 11px/1 ui-monospace,SFMono-Regular,Menlo,monospace;
+  font:850 11px/1 ui-monospace,monospace;
   letter-spacing:.14em;
   fill:#9498a0;
 }
@@ -1935,7 +1928,7 @@ svg{
 }
 
 .footer-col b{
-  font:800 11px/1 ui-monospace,SFMono-Regular,Menlo,monospace;
+  font:800 11px/1 ui-monospace,monospace;
   letter-spacing:.14em;
   color:#5c6169;
 }
@@ -2176,13 +2169,13 @@ svg{
   border-radius:7px;
   background:#dce6f2;
   color:#1d3452;
-  font:850 10.5px/1 ui-monospace,SFMono-Regular,Menlo,monospace;
+  font:850 10.5px/1 ui-monospace,monospace;
   white-space:nowrap;
 }
 
 .wx-id-inline em{
   color:#687587;
-  font:700 9px/1 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  font:700 9px/1 system-ui,sans-serif;
   font-style:normal;
 }
 
@@ -2281,7 +2274,7 @@ svg{
   border-radius:6px;
   background:linear-gradient(145deg,#fff 0%,#e6ecf4 100%);
   color:#516681;
-  font:800 8.7px/1 ui-monospace,SFMono-Regular,Menlo,monospace;
+  font:800 8.7px/1 ui-monospace,monospace;
   letter-spacing:-.035em;
   box-shadow:0 1px 2px rgba(52,65,83,.045);
 }
@@ -2294,7 +2287,7 @@ svg{
 .referral-arrow{
   flex:none;
   color:#94a1b2;
-  font:600 10px/1 ui-monospace,SFMono-Regular,Menlo,monospace;
+  font:600 10px/1 ui-monospace,monospace;
 }
 
 /* 价格相对整张推荐礼卡片定位，不跟随左侧流程的行高 */
@@ -4979,13 +4972,13 @@ body{color:var(--reading-ink)}
             <h2 id="more-services-title">其他 AI 会员服务</h2>
             <p>除 ChatGPT 外，Claude、Grok、Gemini 也可选购。</p>
           </div>
-          <a class="more-services-all" href="https://www.16688.store/shop/XIAOGU" target="_blank" rel="noopener noreferrer">
+          <a class="more-services-all" href="https://www.16688.com.cn/shop/XIAOGU" target="_blank" rel="noopener noreferrer">
             前往卡网 <span aria-hidden="true">↗</span>
           </a>
         </div>
 
         <div class="service-grid reveal d1">
-          <a class="service-card service-card-claude" href="https://www.16688.store/shop/XIAOGU" target="_blank" rel="noopener noreferrer" aria-label="前往卡网查看 Claude 服务">
+          <a class="service-card service-card-claude" href="https://www.16688.com.cn/shop/XIAOGU" target="_blank" rel="noopener noreferrer" aria-label="前往卡网查看 Claude 服务">
             <span class="service-mark service-mark-claude" aria-hidden="true">C</span>
             <span class="service-copy">
               <strong>Claude</strong>
@@ -4995,7 +4988,7 @@ body{color:var(--reading-ink)}
             <span class="service-arrow" aria-hidden="true">↗</span>
           </a>
 
-          <a class="service-card service-card-grok" href="https://www.16688.store/shop/XIAOGU" target="_blank" rel="noopener noreferrer" aria-label="前往卡网查看 Grok 服务">
+          <a class="service-card service-card-grok" href="https://www.16688.com.cn/shop/XIAOGU" target="_blank" rel="noopener noreferrer" aria-label="前往卡网查看 Grok 服务">
             <span class="service-mark service-mark-grok" aria-hidden="true">G</span>
             <span class="service-copy">
               <strong>Grok</strong>
@@ -5005,7 +4998,7 @@ body{color:var(--reading-ink)}
             <span class="service-arrow" aria-hidden="true">↗</span>
           </a>
 
-          <a class="service-card service-card-gemini" href="https://www.16688.store/shop/XIAOGU" target="_blank" rel="noopener noreferrer" aria-label="前往卡网查看 Gemini 服务">
+          <a class="service-card service-card-gemini" href="https://www.16688.com.cn/shop/XIAOGU" target="_blank" rel="noopener noreferrer" aria-label="前往卡网查看 Gemini 服务">
             <span class="service-mark service-mark-gemini" aria-hidden="true">✦</span>
             <span class="service-copy">
               <strong>Gemini</strong>
@@ -6091,7 +6084,7 @@ body{color:var(--reading-ink)}
       <!-- 卡网自助 -->
       <a
         class="modal-option"
-        href="https://www.16688.store/shop/XIAOGU"
+        href="https://www.16688.com.cn/shop/XIAOGU"
         target="_blank"
         rel="noopener noreferrer"
         aria-label="前往卡网自助下单"

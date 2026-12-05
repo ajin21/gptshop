@@ -3,3 +3,9 @@ https://:project.pages.dev/*
 
 https://:version.:project.pages.dev/*
   X-Robots-Tag: noindex
+
+/font/MiSans-*.woff2
+  Cache-Control: public, max-age=86400
+
+/font/MiSans-*.otf
+  Cache-Control: public, max-age=86400

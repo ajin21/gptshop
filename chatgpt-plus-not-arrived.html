@@ -5,7 +5,7 @@
 <style>
 :root{--bg:#f7f8f5;--ink:#1b221d;--body:#4b5a51;--line:#d6ded4;--accent:#d9f38f;--deep:#55733f;--dark:#182119}
 *{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--ink);font:16px/1.8 Inter,"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+body{background:var(--bg);color:var(--ink);font:16px/1.8 system-ui,sans-serif;-webkit-font-smoothing:antialiased}
 a{color:var(--deep)}.w{width:min(980px,calc(100% - 32px));margin:0 auto}
 .top{position:sticky;top:0;z-index:9;background:rgba(247,248,245,.92);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 .top .w{display:flex;align-items:center;gap:14px;height:64px}
@@ -14,7 +14,7 @@ a{color:var(--deep)}.w{width:min(980px,calc(100% - 32px));margin:0 auto}
 .btn{display:inline-flex;align-items:center;justify-content:center;height:44px;padding:0 20px;border-radius:11px;background:var(--accent);border:1px solid #cfe49b;color:#253d18!important;font-weight:850;font-size:14px;text-decoration:none}
 .hero{padding:50px 0 36px;background:radial-gradient(600px 300px at 85% 10%,rgba(211,239,139,.28),transparent 70%),linear-gradient(180deg,#f8faf7,#f0f5ed)}
 .crumb{font-size:13px;color:#66736b;margin-bottom:16px}.crumb a{color:#66736b}
-.eyebrow{font:850 11px/1 ui-monospace,Menlo,monospace;letter-spacing:.17em;color:#5c695f}
+.eyebrow{font:850 11px/1 ui-monospace,monospace;letter-spacing:.17em;color:#5c695f}
 h1{font-size:clamp(1.9rem,5.2vw,3rem);font-weight:950;line-height:1.18;letter-spacing:-.045em;margin:14px 0 16px;max-width:820px}
 .lede{max-width:700px;color:var(--body)}
 .article,.cta,.more{max-width:820px;margin-left:auto;margin-right:auto}
@@ -25,7 +25,7 @@ h1{font-size:clamp(1.9rem,5.2vw,3rem);font-weight:950;line-height:1.18;letter-sp
 .article ul,.article ol{list-style:none;padding:0}
 .article ul li{position:relative;padding-left:22px}.article ul li::before{content:"";position:absolute;left:2px;top:.78em;width:8px;height:8px;border-radius:50%;background:#a7c27d}
 .article ol{counter-reset:s}.article ol li{counter-increment:s;position:relative;padding:12px 14px 12px 56px;margin-bottom:8px;border:1px solid var(--line);border-radius:14px;background:#f7faf5}
-.article ol li::before{content:counter(s);position:absolute;left:14px;top:50%;transform:translateY(-50%);width:28px;height:28px;border-radius:50%;background:var(--accent);color:#253d18;font:850 13px/28px ui-monospace,Menlo,monospace;text-align:center}
+.article ol li::before{content:counter(s);position:absolute;left:14px;top:50%;transform:translateY(-50%);width:28px;height:28px;border-radius:50%;background:var(--accent);color:#253d18;font:850 13px/28px ui-monospace,monospace;text-align:center}
 .tw{overflow-x:auto;margin:14px 0;border:1px solid var(--line);border-radius:14px}
 .article table{width:100%;border-collapse:collapse;font-size:14px;min-width:460px}
 .article th,.article td{padding:12px 14px;border-bottom:1px solid #e5ebe4;text-align:left}.article tr:last-child td{border-bottom:0}
@@ -33,7 +33,7 @@ h1{font-size:clamp(1.9rem,5.2vw,3rem);font-weight:950;line-height:1.18;letter-sp
 .cta{padding:28px 30px;margin-bottom:24px;border-radius:21px;background:var(--dark);color:#f1f6ef;display:flex;flex-wrap:wrap;gap:18px;align-items:center;justify-content:space-between}
 .cta h3{font-size:1.25rem;font-weight:950;margin-bottom:4px}.cta p{color:#b9c4bb;font-size:14px;margin:0}
 .acts{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
-.wx{font:850 13px ui-monospace,Menlo,monospace;color:#d9eeae;border:1px solid #3c4a3f;border-radius:10px;padding:12px 14px}
+.wx{font:850 13px ui-monospace,monospace;color:#d9eeae;border:1px solid #3c4a3f;border-radius:10px;padding:12px 14px}
 .more{margin-bottom:52px}.more h3{font-size:13px;margin-bottom:12px;color:#5c695f;font-weight:900;letter-spacing:.08em}
 .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
 .g a{display:block;padding:16px;background:#fff;border:1px solid var(--line);border-radius:16px;text-decoration:none;color:var(--ink);font-weight:850;font-size:14.5px;line-height:1.4;transition:transform .2s,border-color .2s}
@@ -88,6 +88,6 @@ footer{background:#eaf0f8;border-color:#d9e3ef;color:#5c7088}
 <h2>退款规则</h2><p>未充值、未到账可申请退款；已充值并到账后不支持退款。请保留订单信息，由客服核验后处理。</p>
 <p>步骤见<a href="/chatgpt-plus-recharge" target="_blank" rel="noopener noreferrer">怎么充值</a>，更多问题见<a href="/chatgpt-plus-faq" target="_blank" rel="noopener noreferrer">常见问题大全</a>。</p>
 </article>
-<section class="cta"><div><h3>需要开通 ChatGPT Plus / Pro？</h3><p>开通到本人账号，订单可查，正常约 2–5 分钟到账。</p></div><div class="acts"><a class="btn" href="https://www.16688.store/shop/XIAOGU" target="_blank" rel="noopener noreferrer">去卡网自助购买</a><span class="wx">微信 JJJyt888</span></div></section>
+<section class="cta"><div><h3>需要开通 ChatGPT Plus / Pro？</h3><p>开通到本人账号，订单可查，正常约 2–5 分钟到账。</p></div><div class="acts"><a class="btn" href="https://www.16688.com.cn/shop/XIAOGU" target="_blank" rel="noopener noreferrer">去卡网自助购买</a><span class="wx">微信 JJJyt888</span></div></section>
 <section class="more"><h3>相关阅读</h3><div class="g"><a href="/" target="_blank" rel="noopener noreferrer">首页套餐<small>查看价格并购买</small></a><a href="/chatgpt-plus-faq" target="_blank" rel="noopener noreferrer">常见问题大全<small>更多问题与解答</small></a><a href="/chatgpt-plus-recharge" target="_blank" rel="noopener noreferrer">怎么充值<small>四步开通与常见错误</small></a><a href="/chatgpt-plus-price" target="_blank" rel="noopener noreferrer">价格与订阅<small>Plus、Pro 方案对比</small></a></div></section></main>
 <footer><div class="w">© 2026 AI 小古 AIXIAOGU. 价格、库存与交付方式以实时商品页为准。</div></footer></body></html>
